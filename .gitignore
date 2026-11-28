@@ -1,0 +1,16 @@
+# Исходные данные
+/dst-3.0_16_1_hh_database.csv
+/dst-3.0_16_1_hh_database.csv.zip
+/ExchangeRates.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
